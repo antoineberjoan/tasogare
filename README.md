@@ -1,42 +1,40 @@
 # Tasogare
 
-Un thème Obsidian calme : une carte de note dans un cadre de 10 px, neuf palettes et une typographie Inter commune au clair et au sombre.
+Tasogare est un thème pour Obsidian. Les notes se détachent des panneaux latéraux grâce à une marge de 10 px. La palette par défaut, **Crépuscule japonais**, associe le blanc et le gris en mode clair et reprend les tons du lac Ashi à l’heure bleue en mode sombre.
 
-![Tasogare en Crépuscule japonais sombre, avec une note et ses propriétés](screenshot.png)
+![Une note en mode sombre avec la palette Crépuscule japonais](screenshot.png)
 
-## Installer
+## Installer le thème
 
-La version publiée s’installe dans **Apparence → Thèmes → Gérer**. Pour un essai local, placer le dossier contenant `theme.css` et `manifest.json` dans `.obsidian/themes/Tasogare`, puis sélectionner Tasogare.
+Dans **Réglages → Apparence → Thèmes → Gérer**, rechercher **Tasogare**, puis l’installer et l’activer. Le thème fonctionne avec les fonctions intégrées d’Obsidian.
 
-Le thème s’applique directement dans Obsidian. Crépuscule japonais est la palette par défaut. Sur ordinateur, le badge des rétroliens apparaît au survol ou au focus.
+Tasogare **1.9.2** fonctionne à partir d’**Obsidian 1.15.0**. [Journal des versions de Tasogare](CHANGELOG.md)
 
-## Utiliser
+## Lire et éditer depuis une Base
 
-- **Notes** : colonne de lecture de 640 px. Le réglage de taille de police d’Obsidian reste prioritaire ; la base 15 restitue l’échelle typographique de référence.
-- **Bases** : les fichiers `.base` gardent leurs vues et leurs contrôles natifs. Le ratio des images se règle dans chaque vue. Les tableaux disposent d’une marge intérieure, d’un en-tête teinté et de séparations entre les lignes et les colonnes, issus des rôles du thème.
-- **Pages de collection** : ajouter `wide` à la propriété native `cssclasses` pour une note large, y compris sa Base intégrée.
-- **Propriétés** : champs natifs éditables, valeurs alignées sur une colonne et bouton d’ajout visible. Obsidian empile les libellés et les valeurs quand la note devient étroite.
-- **Consulter une fiche depuis une Base.** Sur ordinateur, survoler le lien vers la note avec **Aperçu de page** activé dans les extensions principales. Selon les réglages, maintenir `Cmd` sur Mac ou `Ctrl` sous Windows et Linux pendant le survol. [Aperçu de page](https://obsidian.md/help/plugins/page-preview)
-- **Éditer une fiche en gardant la Base ouverte.** Faire `Cmd` + clic sur le lien sur Mac, ou `Ctrl` + clic sous Windows et Linux. La fiche s’ouvre dans un nouvel onglet. Pour l’afficher à côté de la Base, faire glisser son onglet vers le bord droit du volet. [Onglets et volets](https://obsidian.md/help/tabs)
-- **Panneaux** : le bouton de repli se trouve sur la ligne des onglets. L’aide et les réglages restent sur la ligne du sélecteur de coffre. Le panneau reste redimensionnable dans Obsidian.
+Chaque ligne d’un tableau et chaque carte d’un Kanban représente une note du coffre. Cliquer sur le nom dans le tableau ou sur la carte pour ouvrir la note.
 
-```yaml
-cssclasses: [wide]
-```
+- **Consulter la note en gardant la Base à l’écran.** Sur ordinateur, survoler le lien avec l’extension principale **Aperçu de page** activée. Selon les réglages, maintenir `Cmd` sur Mac ou `Ctrl` sous Windows et Linux pendant le survol. [Aide sur l’aperçu](https://obsidian.md/help/plugins/page-preview)
+- **Éditer la note en gardant la Base ouverte.** Faire `Cmd` + clic sur le lien sur Mac, ou `Ctrl` + clic sous Windows et Linux. La note s’ouvre dans un nouvel onglet. Pour voir la note et la Base côte à côte, faire glisser l’onglet de la note vers le bord droit du volet. [Aide sur les onglets et les volets](https://obsidian.md/help/tabs)
 
-Crépuscule japonais reprend les tons du lac Ashi à l’heure bleue. Larch emprunte l’or du mélèze. Les deux palettes et Graphite utilisent des cartes blanches et un cadre gris neutre en mode clair. Les neuf palettes et leurs contrastes sont détaillés dans [les couleurs](docs/couleur-obsidian.md).
+## Adapter l’affichage
 
-## Construire
+**Largeur de lecture.** La colonne de texte mesure jusqu’à 640 px lorsque la largeur de ligne lisible est activée. Pour donner plus de place à une Base intégrée, ajouter `wide` à la propriété `cssclasses` de la note qui la contient.
 
-`theme.css` est la seule source de style et le fichier directement lu par Obsidian. Il comporte trois couches :
+**Typographie.** Tasogare utilise Inter par défaut et respecte la taille de texte choisie dans Obsidian. La taille de référence est de 15 px.
 
-1. **Données** : palettes, échelle typographique et mesures.
-2. **Rôles** : variables natives d’Obsidian alimentées par ces données.
-3. **Composants** : règles limitées au cadre, aux onglets, à la navigation, aux propriétés et aux surfaces.
+**Palettes.** Crépuscule japonais, Larch et Graphite partagent un fond blanc et un cadre gris en mode clair. Leurs couleurs se distinguent davantage en mode sombre. Les neuf palettes du thème sont disponibles dans l’extension facultative Style Settings. [Palettes et contrastes](docs/couleur-obsidian.md)
 
-Aucune compilation, aucun JavaScript d’affichage et aucun fragment CSS additionnel ne sont nécessaires. Sur ordinateur, la barre d’état suit le volet actif par ancrage CSS. Obsidian place le menu du coffre et les fragments CSS peuvent surcharger le thème. [Recommandations officielles pour les thèmes](https://docs.obsidian.md/Themes/App+themes/Theme+guidelines)
+## Crédits et licence
 
-## Vérifier
+La navigation à libellés et la structure des palettes s’inspirent de Minimal, le thème de Steph Ango (Kepano). Tasogare définit ses propres couleurs, sa typographie et ses espacements. [Minimal](https://github.com/kepano/obsidian-minimal) · [Notice de Minimal](licences/minimal.txt) · [Licence MIT de Tasogare](LICENSE)
+
+<details>
+<summary>Développer, vérifier et publier le thème</summary>
+
+Obsidian lit directement `theme.css`. Le fichier définit les couleurs et les mesures de base, les associe aux variables natives d’Obsidian, puis les applique aux composants. Pour tester une modification locale, copier `theme.css` et `manifest.json` dans `.obsidian/themes/Tasogare` dans un coffre de test, puis activer le thème dans ce coffre. [Documentation du thème](docs/README.md) · [Consignes de revue](AGENTS.md)
+
+### Vérifications
 
 ```bash
 python3 outils/verifier.py
@@ -44,11 +42,12 @@ python3 -m unittest discover -s outils -p 'test_*.py'
 git diff --check
 ```
 
-Ces contrôles couvrent les variables, les déclarations répétées, les ressources distantes, les valeurs brutes hors des fondations, la portée des propriétés, les contrastes et la documentation des palettes.
+Le vérificateur contrôle notamment les variables, les contrastes et la correspondance entre les palettes et leur documentation.
 
-Les versions des outils de développement sont fixées dans `requirements-dev.txt` (`python3 -m pip install -r requirements-dev.txt`). Le test d’interface utilise Playwright et une instance **isolée** d’Obsidian 1.15 avec un port CDP, une interface anglaise et zéro plugin communautaire :
+Pour comparer les interactions avec Minimal, installer les dépendances de `requirements-dev.txt` et ouvrir un coffre de test dans Obsidian de bureau, en anglais, avec les extensions communautaires désactivées et un port CDP ouvert. Installer le CSS à vérifier dans ce coffre avant de lancer le test.
 
 ```bash
+python3 -m pip install -r requirements-dev.txt
 python3 outils/verifier-interface.py \
   --cdp http://127.0.0.1:9231 \
   --coffre /chemin/du/coffre-de-test \
@@ -56,14 +55,10 @@ python3 outils/verifier-interface.py \
   --sortie /chemin/des/resultats
 ```
 
-Le test crée ses trois fiches et sa Base, puis les supprime. Il vérifie les palettes, seize dispositions, l’ouverture et le placement natifs du menu du coffre, les rétroliens dans le volet actif, les propriétés longues et leur édition, la largeur des pages et la parité des interactions des Bases avec Minimal. Les fichiers Markdown préexistants doivent rester identiques. L’option `--reference /chemin/avant.css` compare aussi les couleurs et la typographie au thème précédent.
+Le test crée puis supprime ses données et vérifie que les notes préexistantes conservent leur contenu. Il couvre notamment les propriétés, les vues des Bases, les panneaux et les onglets empilés. L’option `--reference /chemin/avant.css` compare les couleurs et la typographie à une révision précédente.
 
-[AGENTS.md](AGENTS.md) porte le contrat de revue. Les tests sous Linux ne valident pas une installation sur Mac ni un appareil mobile réel.
+### Publication
 
-## Publier
+Le tag Git doit correspondre à la version indiquée dans `manifest.json`. Un tag ordinaire crée un brouillon. Un tag annoté portant le sujet `Publier Tasogare <version>` déclenche la vérification et la publication de `manifest.json` et `theme.css`.
 
-Le tag doit correspondre à la version du manifeste. Un tag ordinaire crée un brouillon. Un tag annoté dont le sujet est `Publier Tasogare <version>` publie la release après validation du thème et ajout de `manifest.json` et `theme.css`.
-
-## Crédits et licence
-
-La structure des palettes et la navigation avec libellés s’inspirent de Minimal de Steph Ango, sous licence MIT ; la [notice](licences/minimal.txt) est incluse. Les fondations décrivent leurs autres sources. Tasogare est distribué sous [licence MIT](LICENSE).
+</details>
