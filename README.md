@@ -16,7 +16,8 @@ Le thème s’applique directement dans Obsidian. Crépuscule japonais est la pa
 - **Bases** : les fichiers `.base` gardent leurs vues et leurs contrôles natifs. Le ratio des images se règle dans chaque vue. Les tableaux disposent d’une marge intérieure, d’un en-tête teinté et de séparations entre les lignes et les colonnes, issus des rôles du thème.
 - **Pages de collection** : ajouter `wide` à la propriété native `cssclasses` pour une note large, y compris sa Base intégrée.
 - **Propriétés** : champs natifs éditables, valeurs alignées sur une colonne et bouton d’ajout visible. Obsidian empile les libellés et les valeurs quand la note devient étroite.
-- **Ouvrir une fiche à côté** : utiliser **Ouvrir dans un nouveau volet** dans le menu du lien. Le thème applique les mêmes surfaces et espacements aux volets natifs.
+- **Consulter une fiche depuis une Base.** Sur ordinateur, survoler le lien vers la note avec **Aperçu de page** activé dans les extensions principales. Selon les réglages, maintenir `Cmd` sur Mac ou `Ctrl` sous Windows et Linux pendant le survol. [Aperçu de page](https://obsidian.md/help/plugins/page-preview)
+- **Éditer une fiche en gardant la Base ouverte.** Faire `Cmd` + clic sur le lien sur Mac, ou `Ctrl` + clic sous Windows et Linux. La fiche s’ouvre dans un nouvel onglet. Pour l’afficher à côté de la Base, faire glisser son onglet vers le bord droit du volet. [Onglets et volets](https://obsidian.md/help/tabs)
 - **Panneaux** : le bouton de repli se trouve sur la ligne des onglets. L’aide et les réglages restent sur la ligne du sélecteur de coffre. Le panneau reste redimensionnable dans Obsidian.
 
 ```yaml
@@ -24,10 +25,6 @@ cssclasses: [wide]
 ```
 
 Crépuscule japonais reprend les tons du lac Ashi à l’heure bleue. Larch emprunte l’or du mélèze. Les deux palettes et Graphite utilisent des cartes blanches et un cadre gris neutre en mode clair. Les neuf palettes et leurs contrastes sont détaillés dans [les couleurs](docs/couleur-obsidian.md).
-
-## Extension facultative Yoi
-
-Yoi ouvre les fiches des Bases dans un tiroir éditable, dans le même onglet. C’est une extension pour Obsidian de bureau 1.15 ou ultérieur, compatible avec Tasogare et le thème par défaut. Elle s’installe manuellement. [Télécharger Yoi 0.4.0](https://github.com/antoineberjoan/tasogare/raw/refs/heads/main/extras/yoi/Yoi-0.4.0.zip) · [Installation et code](extras/yoi)
 
 ## Construire
 
